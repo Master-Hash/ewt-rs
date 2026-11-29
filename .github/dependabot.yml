@@ -9,7 +9,7 @@ updates:
     directory: "/"
     schedule:
       interval: cron
-      cronjob: "0 20 * * 0"
+      cronjob: "0 0 2 */3 *"
       timezone: Etc/UTC
   - package-ecosystem: cargo
     directory: "/"
@@ -25,6 +25,6 @@ updates:
           - major
     schedule:
       interval: cron
-      cronjob: "23 20 * * 0"
+      cronjob: "0 0 2 */3 *"
       timezone: Etc/UTC
     open-pull-requests-limit: 10
