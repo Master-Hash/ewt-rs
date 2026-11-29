@@ -25,6 +25,6 @@ updates:
           - major
     schedule:
       interval: cron
-      cronjob: "0 0 2 */3 *"
+      cronjob: "20 0 2 */3 *"
       timezone: Etc/UTC
     open-pull-requests-limit: 10
